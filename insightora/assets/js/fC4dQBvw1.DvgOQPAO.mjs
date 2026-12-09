@@ -1,0 +1,1 @@
+import{a as e,o as t,s as n}from"./augiA20Il.D9ilAQ80.mjs";n();export{t as __FramerMetadata__,e as default};
